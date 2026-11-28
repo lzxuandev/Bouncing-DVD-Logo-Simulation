@@ -1,4 +1,4 @@
-# Bouncing DVD Logo
+# Bouncing DVD Logo Simulation
  A classic bouncing DVD logo built with C and SDL3. *(**Just for entertainment, no AI-generated code.**)*
 
 https://github.com/user-attachments/assets/bef05e1c-be24-449b-b887-ed74c20fb744
